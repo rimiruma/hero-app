@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/DgfDGTth/taskflow.webp",
+    "title": "TaskFlow",
+    "companyName": "Zenova Labs",
+    "description": "Organize your work and life seamlessly with smart scheduling and AI reminders.",
+    "size": 45,
+    "reviews": 20451,
+    "ratingAvg": 4.7,
+    "downloads": 1250000,
+    "ratings": [
+      { "name": "1 star", "count": 350 },
+      { "name": "2 star", "count": 720 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 6300 },
+      { "name": "5 star", "count": 11281 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/ccVX4z3w/channels4-profile.jpg",
+    "title": "FitPulse",
+    "companyName": "HealthNext",
+    "description": "Track workouts, heart rate, and sleep patterns with real-time analytics.",
+    "size": 80,
+    "reviews": 30120,
+    "ratingAvg": 4.5,
+    "downloads": 2870000,
+    "ratings": [
+      { "name": "1 star", "count": 510 },
+      { "name": "2 star", "count": 960 },
+      { "name": "3 star", "count": 2700 },
+      { "name": "4 star", "count": 9800 },
+      { "name": "5 star", "count": 16150 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/XkVBd0hR/images.jpg",
+    "title": "PhotoForge",
+    "companyName": "PixelPoint",
+    "description": "Professional photo editing tools in your pocket with cloud backup.",
+    "size": 110,
+    "reviews": 18900,
+    "ratingAvg": 4.6,
+    "downloads": 2200000,
+    "ratings": [
+      { "name": "1 star", "count": 420 },
+      { "name": "2 star", "count": 890 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 5900 },
+      { "name": "5 star", "count": 9690 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/8g4ZnkVx/download.png",
+    "title": "NoteSpace",
+    "companyName": "BrainSync Inc.",
+    "description": "Sync your thoughts and ideas across all devices with AI summarization.",
+    "size": 35,
+    "reviews": 9800,
+    "ratingAvg": 4.3,
+    "downloads": 890000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 440 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 3200 },
+      { "name": "5 star", "count": 4160 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/SD04pN2j/image.jpg",
+    "title": "BudgetBuddy",
+    "companyName": "Finovate Apps",
+    "description": "Smart finance tracker to help you save money effortlessly.",
+    "size": 55,
+    "reviews": 14600,
+    "ratingAvg": 4.4,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 280 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 2200 },
+      { "name": "4 star", "count": 4700 },
+      { "name": "5 star", "count": 6720 }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co.com/4ZSS6HkL/download.jpg",
+    "title": "Travelio",
+    "companyName": "WanderWorld",
+    "description": "Discover, plan, and book your next trip all in one place.",
+    "size": 92,
+    "reviews": 25670,
+    "ratingAvg": 4.8,
+    "downloads": 3100000,
+    "ratings": [
+      { "name": "1 star", "count": 410 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 7100 },
+      { "name": "5 star", "count": 15760 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co.com/dwKSsmNX/images.jpg",
+    "title": "Langly",
+    "companyName": "EduVerse",
+    "description": "Master new languages using short AI-powered daily lessons.",
+    "size": 67,
+    "reviews": 31200,
+    "ratingAvg": 4.9,
+    "downloads": 5400000,
+    "ratings": [
+      { "name": "1 star", "count": 370 },
+      { "name": "2 star", "count": 560 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 5900 },
+      { "name": "5 star", "count": 22870 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co.com/nMzqQQdw/download.jpg",
+    "title": "GameZone",
+    "companyName": "PlayCore Studios",
+    "description": "Instant access to hundreds of casual and arcade games online.",
+    "size": 120,
+    "reviews": 43200,
+    "ratingAvg": 4.2,
+    "downloads": 8600000,
+    "ratings": [
+      { "name": "1 star", "count": 2200 },
+      { "name": "2 star", "count": 3600 },
+      { "name": "3 star", "count": 7200 },
+      { "name": "4 star", "count": 10800 },
+      { "name": "5 star", "count": 19400 }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "https://i.ibb.co.com/dsxkNrkb/download-1.png",
+    "title": "MusicWave",
+    "companyName": "SonicStream",
+    "description": "Stream your favorite music with personalized AI playlists.",
+    "size": 88,
+    "reviews": 50100,
+    "ratingAvg": 4.6,
+    "downloads": 9100000,
+    "ratings": [
+      { "name": "1 star", "count": 850 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 4500 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 28800 }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "https://i.ibb.co.com/d4BBbG4r/download.jpg",
+    "title": "MindEase",
+    "companyName": "Calmify Co.",
+    "description": "Meditation and relaxation app that helps you find inner peace.",
+    "size": 62,
+    "reviews": 19000,
+    "ratingAvg": 4.8,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 410 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 12490 }
+    ]
+  },
+  {
+    "id": 11,
+    "image": "https://i.ibb.co.com/kgXWKhzL/images.jpg",
+    "title": "ShopEasy",
+    "companyName": "EcomHub",
+    "description": "Online shopping made simple with AI recommendations and fast delivery.",
+    "size": 98,
+    "reviews": 61000,
+    "ratingAvg": 4.5,
+    "downloads": 14000000,
+    "ratings": [
+      { "name": "1 star", "count": 2200 },
+      { "name": "2 star", "count": 2900 },
+      { "name": "3 star", "count": 6000 },
+      { "name": "4 star", "count": 16000 },
+      { "name": "5 star", "count": 33900 }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "https://i.ibb.co.com/Mk4KfbPD/download.jpg",
+    "title": "StudySync",
+    "companyName": "Learnify",
+    "description": "Collaborative study app for students with notes, quizzes, and progress tracking.",
+    "size": 76,
+    "reviews": 21800,
+    "ratingAvg": 4.7,
+    "downloads": 3100000,
+    "ratings": [
+      { "name": "1 star", "count": 310 },
+      { "name": "2 star", "count": 580 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 6200 },
+      { "name": "5 star", "count": 12910 }
+    ]
+  },
+  {
+    "id": 13,
+    "image": "https://i.ibb.co.com/yFFrg82q/images.jpg",
+    "title": "WeatherGo",
+    "companyName": "SkyMap Technologies",
+    "description": "Accurate weather forecasts and radar maps powered by AI modeling.",
+    "size": 49,
+    "reviews": 17200,
+    "ratingAvg": 4.4,
+    "downloads": 4500000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 820 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 5300 },
+      { "name": "5 star", "count": 8380 }
+    ]
+  },
+  {
+    "id": 14,
+    "image": "https://i.ibb.co.com/tTsLj88N/download.jpg",
+    "title": "CryptoTrack",
+    "companyName": "FinChain",
+    "description": "Monitor crypto prices, news, and trends with real-time updates.",
+    "size": 85,
+    "reviews": 24900,
+    "ratingAvg": 4.5,
+    "downloads": 6100000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 3400 },
+      { "name": "4 star", "count": 7600 },
+      { "name": "5 star", "count": 12700 }
+    ]
+  },
+  {
+    "id": 15,
+    "image": "https://i.ibb.co.com/mmtk6fv/download-1.jpg",
+    "title": "ChefMate",
+    "companyName": "Cookify Labs",
+    "description": "Get recipes based on ingredients you already have at home.",
+    "size": 58,
+    "reviews": 15500,
+    "ratingAvg": 4.6,
+    "downloads": 2700000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 580 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 9820 }
+    ]
+  },
+  {
+    "id": 16,
+    "image": "https://i.ibb.co.com/cSKvB0rj/download.jpg",
+    "title": "WorkHive",
+    "companyName": "TeamLink",
+    "description": "Collaborate on projects in real time with shared boards and chat.",
+    "size": 101,
+    "reviews": 28700,
+    "ratingAvg": 4.7,
+    "downloads": 3800000,
+    "ratings": [
+      { "name": "1 star", "count": 510 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2300 },
+      { "name": "4 star", "count": 7400 },
+      { "name": "5 star", "count": 17690 }
+    ]
+  },
+  {
+    "id": 17,
+    "image": "https://i.ibb.co.com/TxKjbfHk/images.jpg",
+    "title": "NewsHub",
+    "companyName": "InfoPulse",
+    "description": "Stay updated with real-time global and local news feeds.",
+    "size": 42,
+    "reviews": 33100,
+    "ratingAvg": 4.3,
+    "downloads": 7200000,
+    "ratings": [
+      { "name": "1 star", "count": 1800 },
+      { "name": "2 star", "count": 2100 },
+      { "name": "3 star", "count": 4600 },
+      { "name": "4 star", "count": 9500 },
+      { "name": "5 star", "count": 15100 }
+    ]
+  },
+  {
+    "id": 18,
+    "image": "https://i.ibb.co.com/qL8DQxg1/images-1.png",
+    "title": "Readify",
+    "companyName": "BookMind",
+    "description": "Personalized reading tracker and book recommendations.",
+    "size": 69,
+    "reviews": 9800,
+    "ratingAvg": 4.8,
+    "downloads": 1400000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 230 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 2700 },
+      { "name": "5 star", "count": 6050 }
+    ]
+  },
+  {
+    "id": 19,
+    "image": "https://i.ibb.co.com/zhJDq8jS/download.jpg",
+    "title": "StreamBox",
+    "companyName": "VPlay Media",
+    "description": "Stream movies, shows, and short videos with adaptive streaming.",
+    "size": 132,
+    "reviews": 68100,
+    "ratingAvg": 4.5,
+    "downloads": 12500000,
+    "ratings": [
+      { "name": "1 star", "count": 2600 },
+      { "name": "2 star", "count": 3800 },
+      { "name": "3 star", "count": 7600 },
+      { "name": "4 star", "count": 16800 },
+      { "name": "5 star", "count": 37300 }
+    ]
+  },
+  {
+    "id": 20,
+    "image": "https://i.ibb.co.com/xqg6CB88/images.jpg",
+    "title": "SoundNest",
+    "companyName": "EchoWare",
+    "description": "Create and share your own sound mixes with friends.",
+    "size": 73,
+    "reviews": 15000,
+    "ratingAvg": 4.6,
+    "downloads": 2300000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 9100 }
+    ]
+  }
+]
